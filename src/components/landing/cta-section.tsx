@@ -6,7 +6,7 @@ export function CtaSection() {
   return (
     <section id="request-pilot" className="relative bg-primary text-primary-foreground">
       <WaveDivider position="top" className="text-primary" />
-      <div className="container mx-auto px-4 text-center py-20 sm:py-28">
+      <div className="container relative z-10 mx-auto px-4 text-center py-20 sm:py-28">
         <h2 className="text-3xl font-bold tracking-tight sm:text-5xl font-headline">
           Be Part of the Future of Marine Trade
         </h2>
