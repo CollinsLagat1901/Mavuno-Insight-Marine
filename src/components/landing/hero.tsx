@@ -1,0 +1,42 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import { getPlaceholderImage } from "@/lib/images";
+import { PlayCircle } from "lucide-react";
+
+export function Hero() {
+  const heroImage = getPlaceholderImage("hero");
+
+  return (
+    <section className="relative w-full h-[80vh] min-h-[600px] max-h-[800px] flex items-center justify-center text-primary-foreground">
+      <div className="absolute inset-0">
+        <Image
+          src={heroImage.imageUrl}
+          alt={heroImage.description}
+          fill
+          className="object-cover"
+          priority
+          data-ai-hint={heroImage.imageHint}
+        />
+        <div className="absolute inset-0 bg-primary/70" />
+      </div>
+      <div className="relative z-10 container mx-auto px-4 text-center">
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline">
+          Real-time market prices and direct buyers for coastal fishers.
+        </h1>
+        <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-primary-foreground/90">
+          Our platform, accessible via smartphone app, SMS, and a trader dashboard, connects you to the market, ensuring you get the best value for your catch.
+        </p>
+        <div className="mt-10 flex flex-wrap justify-center gap-4">
+          <Button size="lg" asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
+            <Link href="#request-pilot">Request Pilot</Link>
+          </Button>
+          <Button size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10">
+            <PlayCircle className="mr-2 h-5 w-5" />
+            Watch 60s Demo
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}
