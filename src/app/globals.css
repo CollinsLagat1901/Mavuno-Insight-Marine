@@ -68,45 +68,24 @@
 }
 
 @layer utilities {
-  .hero-slide-1, .hero-slide-2, .hero-slide-3, .hero-slide-4, .hero-slide-5 {
-    animation-duration: 25s; /* 5s per image */
+  .hero-slide-1, .hero-slide-2 {
+    animation-duration: 10s; /* 5s per image */
     animation-timing-function: ease-in-out;
     animation-iteration-count: infinite;
     opacity: 0;
   }
   .hero-slide-1 { animation-name: hero-fade-1; }
   .hero-slide-2 { animation-name: hero-fade-2; }
-  .hero-slide-3 { animation-name: hero-fade-3; }
-  .hero-slide-4 { animation-name: hero-fade-4; }
-  .hero-slide-5 { animation-name: hero-fade-5; }
 
   @keyframes hero-fade-1 {
     0% { opacity: 1; }
-    16% { opacity: 1; }
-    20% { opacity: 0; }
+    45% { opacity: 1; }
+    50% { opacity: 0; }
     100% { opacity: 0; }
   }
   @keyframes hero-fade-2 {
-    20% { opacity: 1; }
-    36% { opacity: 1; }
-    40% { opacity: 0; }
-    100% { opacity: 0; }
-  }
-  @keyframes hero-fade-3 {
-    40% { opacity: 1; }
-    56% { opacity: 1; }
-    60% { opacity: 0; }
-    100% { opacity: 0; }
-  }
-  @keyframes hero-fade-4 {
-    60% { opacity: 1; }
-    76% { opacity: 1; }
-    80% { opacity: 0; }
-    100% { opacity: 0; }
-  }
-  @keyframes hero-fade-5 {
-    80% { opacity: 1; }
-    96% { opacity: 1; }
+    50% { opacity: 1; }
+    95% { opacity: 1; }
     100% { opacity: 0; }
   }
 
