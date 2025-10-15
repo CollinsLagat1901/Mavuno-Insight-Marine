@@ -20,7 +20,7 @@ export function Footer() {
           <div className="col-span-1">
             <div className="flex items-center space-x-2 mb-4">
               <Fish className="h-8 w-8 text-primary" />
-              <span className="text-xl font-bold">Mavuno Insight</span>
+              <Link href="https://mavuno-turudi-mashambani.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-xl font-bold hover:underline">Mavuno Insight</Link>
             </div>
             <p className="text-muted-foreground max-w-xs">
               Empowering Coastal Fishers Through Data.
@@ -43,8 +43,8 @@ export function Footer() {
           <div>
             <h3 className="font-semibold tracking-wide text-foreground">Contact & Social</h3>
              <ul className="mt-4 space-y-2">
-               <li><span className="text-muted-foreground">info@mavuno.com</span></li>
-               <li><span className="text-muted-foreground">+254 700 000 000</span></li>
+               <li><a href="mailto:info@theeentity.co.ke" className="text-base text-muted-foreground hover:text-foreground">info@theeentity.co.ke</a></li>
+               <li><a href="tel:+254708889016" className="text-base text-muted-foreground hover:text-foreground">+254708889016</a></li>
             </ul>
             <div className="mt-4 flex space-x-4">
               <Link href="#" className="text-muted-foreground hover:text-primary"><Facebook /></Link>
@@ -56,6 +56,9 @@ export function Footer() {
         
         <div className="mt-12 border-t pt-8 text-center text-sm text-muted-foreground">
           <p>&copy; {new Date().getFullYear()} Mavuno Insight Marine. All rights reserved.</p>
+          <p className="mt-2">
+            Powered by <Link href="https://www.theeentity.co.ke/" target="_blank" rel="noopener noreferrer" className="font-semibold text-foreground hover:underline">Thee entity</Link>
+          </p>
         </div>
       </div>
     </footer>

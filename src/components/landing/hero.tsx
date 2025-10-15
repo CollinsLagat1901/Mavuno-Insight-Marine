@@ -1,8 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { getPlaceholderImage } from "@/lib/images";
-import { Anchor, BarChart, BadgePercent, Coins } from "lucide-react";
+import { Anchor, BarChart, Coins } from "lucide-react";
 import { WaveDivider } from "./wave-divider";
 
 const slideImages = [
@@ -41,7 +40,7 @@ export function Hero() {
                 data-ai-hint={slide.imageHint}
              />
          ))}
-         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent"></div>
+         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent"></div>
       </div>
      
       <WaveDivider position="bottom" className="text-background" />
@@ -77,6 +76,9 @@ export function Hero() {
                     <span>{feature.text}</span>
                 </div>
             ))}
+        </div>
+        <div className="mt-8 text-sm text-white/70">
+            Powered by <Link href="https://www.theeentity.co.ke/" target="_blank" rel="noopener noreferrer" className="font-semibold text-white/90 hover:underline">Thee entity</Link>
         </div>
       </div>
     </section>
