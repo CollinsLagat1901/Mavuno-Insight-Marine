@@ -1,23 +1,42 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { getPlaceholderImage } from "@/lib/images";
 import { PlayCircle } from "lucide-react";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+
+const heroImages = [
+  "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/back2.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2JhY2syLmpwZyIsImlhdCI6MTc2MDU2MTEzMSwiZXhwIjoxNzkyMDk3MTMxfQ.VLfYV2MlzsmjQFrjgSc_n-h6_S2VCGEvLGRyGOlpUu8",
+  "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/back4.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2JhY2s0LmpwZyIsImlhdCI6MTc2MDU2MTE1MywiZXhwIjoxNzkyMDk3MTUzfQ.u-GcXasZ8aPDlSVMpyicFybm_OU6l-BdkxhkNNK755M",
+  "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/back5.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2JhY2s1LmpwZyIsImlhdCI6MTc2MDU2MTE2OCwiZXhwIjoxNzkyMDk3MTY4fQ.E_bEuG42nO-_R_pAq-0eSSS7Huh-d2s8MPVYw1zAEoE",
+];
 
 export function Hero() {
-  const heroImage = getPlaceholderImage("hero");
-
   return (
     <section className="relative w-full h-[80vh] min-h-[600px] max-h-[800px] flex items-center justify-center text-primary-foreground">
       <div className="absolute inset-0">
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage.imageHint}
-        />
+        <Carousel className="w-full h-full" opts={{ loop: true }}>
+          <CarouselContent>
+            {heroImages.map((src, index) => (
+              <CarouselItem key={index}>
+                <Image
+                  src={src}
+                  alt={`Hero image ${index + 1}`}
+                  fill
+                  className="object-cover"
+                  priority={index === 0}
+                />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="absolute left-4" />
+          <CarouselNext className="absolute right-4" />
+        </Carousel>
         <div className="absolute inset-0 bg-primary/70" />
       </div>
       <div className="relative z-10 container mx-auto px-4 text-center">
