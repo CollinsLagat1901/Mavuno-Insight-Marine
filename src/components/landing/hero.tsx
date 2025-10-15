@@ -7,13 +7,31 @@ import { WaveDivider } from "./wave-divider";
 const slideImages = [
     {
         id: "hero-slide-1",
-        imageUrl: "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/back4.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2JhY2s0LmpwZyIsImlhdCI6MTc2MDU2MTE1MywiZXhwIjoxNzkyMDk3MTUzfQ.u-GcXasZ8aPDlSVMpyicFybm_OU6l-BdkxhkNNK755M",
-        description: "Fisherman at dawn on the ocean",
-        imageHint: "fisherman dawn"
+        imageUrl: "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/fish.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2Zpc2guanBnIiwiaWF0IjoxNzYwNTYzODUzLCJleHAiOjE3NjMxNTU4NTN9.pcu81BjS5u5zBiAva867WFGkuNmtlfx4yKLB-KhU85c",
+        description: "Close up of a freshly caught fish",
+        imageHint: "fish close-up"
     },
     {
         id: "hero-slide-2",
-        imageUrl: "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/back2.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2JhY2syLmpwZyIsImlhdCI6MTc2MDU2MTEzMSwiZXhwIjoxNzkyMDk3MTMxfQ.VLfYV2MlzsmjQFrjgSc_n-h6_S2VCGEvLGRyGOlpUu8",
+        imageUrl: "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/fisherjmen.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2Zpc2hlcmptZW4uanBnIiwiaWF0IjoxNzYwNTYzODY4LCJleHAiOjE3NjMxNTU4Njh9.UHSOjokp-OCnsqoFO2CnB7RsUoQ1SOdTg5pmg-eYzMg",
+        description: "Group of fishermen working together on a boat",
+        imageHint: "fishermen boat"
+    },
+    {
+        id: "hero-slide-3",
+        imageUrl: "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/fisherman.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2Zpc2hlcm1hbi5qcGciLCJpYXQiOjE3NjA1NjM4ODIsImV4cCI6MTc2MzE1NTg4Mn0.cDCwPWKOkO31QDuX3EHz4wImXCDmx4QJ-wLstszR-tk",
+        description: "A solo fisherman casting a net",
+        imageHint: "fisherman net"
+    },
+    {
+        id: "hero-slide-4",
+        imageUrl: "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/beach.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2JlYWNoLmpwZyIsImlhdCI6MTc2MDU2MzkxNiwiZXhwIjoxNzYzMTU1OTE2fQ.84Ud0LuFPRAR2qHk1YIVUS1hHV2ppf8FEfkC6_ETOEE",
+        description: "Fishing boats resting on a beach",
+        imageHint: "boats beach"
+    },
+    {
+        id: "hero-slide-5",
+        imageUrl: "https://nowqwttrqtklrxgjgxid.supabase.co/storage/v1/object/sign/mavuno/marine/back2.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82ODJlZjdiMC00NWVmLTQ3YzgtOTE4Ni0wMWUyNmM2ZGNiYTMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtYXZ1bm8vbWFyaW5lL2JhY2syLmpwZyIsImlhdCI6MTc2MDU2MzkzMiwiZXhwIjoxNzYzMTU1OTMyfQ.DjiHHRHxazCkU-l319gF1Ukvud1ijSPl3mKcUGXf3zM",
         description: "Fresh fish on crates near shore",
         imageHint: "fish market"
     }
@@ -35,8 +53,8 @@ export function Hero() {
                 src={slide.imageUrl}
                 alt={slide.description}
                 fill
-                priority
-                className={`object-cover ${index === 0 ? 'hero-slide-1' : 'hero-slide-2'}`}
+                priority={index === 0}
+                className={`object-cover ${slide.id}`}
                 data-ai-hint={slide.imageHint}
              />
          ))}
@@ -66,7 +84,7 @@ export function Hero() {
             asChild
             className="text-lg py-7 px-10 border-white/50 text-white hover:bg-white/10"
           >
-            <Link href="#">Watch 60-Second Demo</Link>
+            <Link href="#how-it-works">Watch 60-Second Demo</Link>
           </Button>
         </div>
         <div className="mt-12 flex justify-center gap-6 sm:gap-12">
