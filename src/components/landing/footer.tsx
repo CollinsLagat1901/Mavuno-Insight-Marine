@@ -15,7 +15,7 @@ export function Footer() {
   return (
     <footer id="contact" className="bg-card border-t relative">
       <WaveDivider position="top" className="text-card" />
-       <div className="container mx-auto px-4 pt-20 pb-8">
+       <div className="container relative z-10 mx-auto px-4 pt-20 pb-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="col-span-1">
             <div className="flex items-center space-x-2 mb-4">
