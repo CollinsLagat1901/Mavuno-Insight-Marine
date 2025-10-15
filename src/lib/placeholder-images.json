@@ -4,7 +4,7 @@
       "id": "hero",
       "description": "A fisher holding their catch by the sea.",
       "imageUrl": "https://picsum.photos/seed/mavuno-hero/1200/800",
-      "imageHint": "fisher catch"
+      "imageHint": "fisher sea"
     },
     {
       "id": "feature-prices",
@@ -53,6 +53,24 @@
       "description": "Placeholder for a partner logo.",
       "imageUrl": "https://picsum.photos/seed/mavuno-logo3/200/100",
       "imageHint": "company logo"
+    },
+    {
+      "id": "story-catch",
+      "description": "A fisherman in a small boat hauling a net of fish.",
+      "imageUrl": "https://picsum.photos/seed/story-catch/600/400",
+      "imageHint": "fisherman net"
+    },
+    {
+      "id": "story-list",
+      "description": "A close-up of a smartphone screen showing an app to sell fish.",
+      "imageUrl": "https://picsum.photos/seed/story-list/600/400",
+      "imageHint": "smartphone app"
+    },
+    {
+      "id": "story-paid",
+      "description": "A hand holding money with a fishing boat in the background.",
+      "imageUrl": "https://picsum.photos/seed/story-paid/600/400",
+      "imageHint": "hand money"
     }
   ]
 }
