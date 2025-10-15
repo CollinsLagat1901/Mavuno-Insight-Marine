@@ -43,7 +43,7 @@ export function HowItWorks() {
             aria-hidden="true"
             className="absolute inset-0 hidden md:flex items-center"
           >
-            <div className="w-full border-t-2 border-dashed border-gray-300" />
+            <div className="w-full border-t-2 border-dashed border-border/60" />
           </div>
           <div className="relative grid gap-12 md:grid-cols-3">
             {steps.map((step) => (

@@ -3,12 +3,17 @@ import { Fish, Facebook, Twitter, Linkedin } from "lucide-react";
 import { WaveDivider } from "./wave-divider";
 
 const footerNav = [
-  { title: "Quick Links", links: ["Home", "About", "Pilot Program", "Contact"] },
+  { title: "Quick Links", links: [
+      {label: "Home", href: "/"},
+      {label: "The Problem", href: "#problem"},
+      {label: "Pilot Program", href: "#request-pilot"},
+      {label: "Contact", href: "#contact"},
+  ] },
 ];
 
 export function Footer() {
   return (
-    <footer className="bg-card border-t relative">
+    <footer id="contact" className="bg-card border-t relative">
       <WaveDivider position="top" className="text-card" />
        <div className="container mx-auto px-4 pt-20 pb-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -26,9 +31,9 @@ export function Footer() {
             <h3 className="font-semibold tracking-wide text-foreground">Quick Links</h3>
             <ul className="mt-4 space-y-2">
               {footerNav[0].links.map((link) => (
-                <li key={link}>
-                  <Link href="#" className="text-base text-muted-foreground hover:text-foreground">
-                    {link}
+                <li key={link.label}>
+                  <Link href={link.href} className="text-base text-muted-foreground hover:text-foreground">
+                    {link.label}
                   </Link>
                 </li>
               ))}

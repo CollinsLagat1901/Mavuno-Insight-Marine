@@ -41,7 +41,7 @@ export function Hero() {
                 data-ai-hint={slide.imageHint}
              />
          ))}
-         <div className="absolute inset-0 bg-primary/50 bg-gradient-to-t from-primary/60 via-primary/40 to-transparent"></div>
+         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent"></div>
       </div>
      
       <WaveDivider position="bottom" className="text-background" />

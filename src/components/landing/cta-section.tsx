@@ -27,7 +27,7 @@ export function CtaSection() {
             asChild
             className="text-lg py-7 px-10 border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground/10"
           >
-            <Link href="#">Contact Our Team</Link>
+            <Link href="#contact">Contact Our Team</Link>
           </Button>
         </div>
       </div>
