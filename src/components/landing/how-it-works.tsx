@@ -1,54 +1,60 @@
+import { WaveDivider } from "./wave-divider";
+import { Phone, Handshake, Wallet } from "lucide-react";
 
 const steps = [
   {
     step: 1,
-    title: "Register Your Catch",
+    icon: Phone,
+    title: "List Your Catch",
     description:
-      "Simply register via our app, SMS, or a USSD code. At the landing site, post your catch details or scan a QR tag to instantly list it on the market.",
+      "Send details via our simple app or a quick SMS. Your catch is instantly available to our network of verified buyers.",
   },
   {
     step: 2,
-    title: "Buyers See Offers",
+    icon: Handshake,
+    title: "Get Buyer Offers",
     description:
-      "Verified buyers on our platform receive real-time alerts about your available catch, including details on species, quantity, and location.",
+      "Receive competitive bids in real-time. Communicate directly and choose the best deal that works for you, no pressure.",
   },
   {
     step: 3,
-    title: "Transact Directly",
+    icon: Wallet,
+    title: "Deliver & Get Paid",
     description:
-      "You receive bids and communicate directly with buyers. Agree on a price and arrange for pickup, all through the platform, ensuring a fast and fair deal.",
+      "Confirm the delivery at the landing site, and receive your payment instantly via secure mobile money. It's that simple.",
   },
 ];
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" className="py-16 sm:py-24">
+    <section id="how-it-works" className="py-16 sm:py-24 bg-card relative">
+      <WaveDivider position="top" className="text-card" />
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">
-            A Simple, Reliable Flow
+          <h2 className="text-3xl font-bold tracking-tight sm:text-5xl font-headline">
+            From Catch to Cash in 3 Simple Steps
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            We built Mavuno Insight to be straightforward and accessible, even with a basic phone. Here&apos;s how you can get started in minutes.
+            Our platform is designed for ease of use, ensuring you spend less time selling and more time earning.
           </p>
         </div>
-        <div className="relative mt-12">
+        <div className="relative mt-20">
           <div
             aria-hidden="true"
             className="absolute inset-0 hidden md:flex items-center"
           >
-            <div className="w-full border-t border-dashed border-gray-400" />
+            <div className="w-full border-t-2 border-dashed border-gray-300" />
           </div>
           <div className="relative grid gap-12 md:grid-cols-3">
             {steps.map((step) => (
               <div
                 key={step.step}
-                className="flex flex-col items-center text-center p-6 rounded-lg bg-card shadow-sm"
+                className="flex flex-col items-center text-center p-6 rounded-lg"
               >
-                <div className="flex items-center justify-center h-12 w-12 rounded-full bg-primary text-primary-foreground font-bold text-xl mb-6">
-                  {step.step}
+                <div className="flex items-center justify-center h-20 w-20 rounded-full bg-primary text-primary-foreground font-bold text-xl mb-6 ring-8 ring-card">
+                  <step.icon className="h-10 w-10" />
                 </div>
-                <h3 className="text-xl font-semibold">{step.title}</h3>
+                <h3 className="text-2xl font-semibold mt-4">{step.title}</h3>
                 <p className="mt-2 text-muted-foreground">
                   {step.description}
                 </p>
@@ -57,6 +63,7 @@ export function HowItWorks() {
           </div>
         </div>
       </div>
+      <WaveDivider position="bottom" className="text-card" />
     </section>
   );
 }

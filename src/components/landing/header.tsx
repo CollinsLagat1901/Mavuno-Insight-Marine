@@ -8,9 +8,9 @@ import { Menu, Fish, X } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const navLinks = [
-  { href: "#how-it-works", label: "How It Works" },
+  { href: "#problem", label: "The Problem" },
+  { href: "#solution", label: "Our Solution" },
   { href: "#features", label: "Features" },
-  { href: "#benefits", label: "Benefits" },
 ];
 
 export function Header() {
@@ -18,7 +18,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-14 max-w-screen-2xl items-center">
+      <div className="container flex h-16 max-w-screen-2xl items-center">
         <div className="mr-4 flex items-center">
           <Link href="/" className="flex items-center space-x-2">
             <Fish className="h-6 w-6 text-primary" />
@@ -38,7 +38,7 @@ export function Header() {
         </nav>
         <div className="flex flex-1 items-center justify-end space-x-2">
           <ThemeToggle />
-          <Button asChild>
+          <Button asChild className="hidden sm:inline-flex">
             <Link href="#request-pilot">Request Pilot</Link>
           </Button>
           <Sheet open={isMenuOpen} onOpenChange={setMenuOpen}>
@@ -52,7 +52,7 @@ export function Header() {
                 <Menu className="h-5 w-5" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right">
+            <SheetContent side="right" className="w-[80vw]">
               <div className="flex flex-col h-full">
                 <div className="flex items-center justify-between border-b pb-4">
                    <Link href="/" className="flex items-center space-x-2" onClick={() => setMenuOpen(false)}>
@@ -63,18 +63,23 @@ export function Header() {
                     <X className="h-5 w-5" />
                   </Button>
                 </div>
-                <nav className="flex flex-col items-start space-y-4 mt-8">
+                <nav className="flex flex-col items-start space-y-4 mt-8 text-lg">
                   {navLinks.map((link) => (
                     <Link
                       key={link.href}
                       href={link.href}
-                      className="text-lg font-medium transition-colors hover:text-primary"
+                      className="font-medium transition-colors hover:text-primary"
                       onClick={() => setMenuOpen(false)}
                     >
                       {link.label}
                     </Link>
                   ))}
                 </nav>
+                 <div className="mt-auto pt-8">
+                    <Button asChild className="w-full" size="lg">
+                        <Link href="#request-pilot" onClick={() => setMenuOpen(false)}>Request Pilot Access</Link>
+                    </Button>
+                 </div>
               </div>
             </SheetContent>
           </Sheet>

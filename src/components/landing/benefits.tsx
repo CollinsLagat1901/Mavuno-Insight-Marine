@@ -1,49 +1,66 @@
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Fish, Handshake, Building } from "lucide-react";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { TrendingUp, ScanText, ShieldCheck, Thermometer, BookCheck, Phone } from "lucide-react";
 
-export function Benefits() {
+const features = [
+  {
+    icon: TrendingUp,
+    title: "Real-Time Market Dashboard",
+    description: "Know price trends before selling to maximize your profit from every catch.",
+  },
+  {
+    icon: ScanText,
+    title: "Catch Traceability",
+    description: "Build trust with buyers through verified digital catch records and transparent sourcing.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Secure Mobile Payments",
+    description: "Get paid instantly and safely through integrated mobile money platforms.",
+  },
+  {
+    icon: Thermometer,
+    title: "Weather & Safety Alerts",
+    description: "Receive crucial forecasts to stay safe at sea and plan your trips effectively.",
+  },
+  {
+    icon: BookCheck,
+    title: "Digital Records",
+    description: "Access your complete transaction history and catch data anytime, anywhere.",
+  },
+  {
+    icon: Phone,
+    title: "Dedicated Support Hotline",
+    description: "Human assistance is just a call away whenever you need help or have questions.",
+  },
+];
+
+export function Features() {
   return (
-    <section id="benefits" className="py-16 sm:py-24">
+    <section id="features" className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">
-            Value for Every Stakeholder
+          <h2 className="text-3xl font-bold tracking-tight sm:text-5xl font-headline">
+            Features Designed for Impact
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Our platform is designed to create a win-win ecosystem, from the fisher at sea to the regulator on shore.
+            Practical tools that deliver tangible value, accessible via smartphone and basic SMS.
           </p>
         </div>
-        <Tabs defaultValue="fishers" className="mt-12 w-full max-w-4xl mx-auto">
-          <TabsList className="grid w-full grid-cols-3">
-            <TabsTrigger value="fishers">
-              <Fish className="mr-2 h-4 w-4" /> Fishers
-            </TabsTrigger>
-            <TabsTrigger value="traders">
-              <Handshake className="mr-2 h-4 w-4" /> Traders
-            </TabsTrigger>
-            <TabsTrigger value="regulators">
-              <Building className="mr-2 h-4 w-4" /> Regulators
-            </TabsTrigger>
-          </TabsList>
-          <TabsContent value="fishers" className="mt-6 p-6 bg-card rounded-lg border">
-            <h3 className="text-xl font-semibold mb-2">Higher Prices & Predictability</h3>
-            <p className="text-muted-foreground">
-              Access real-time price information and a wider market of buyers to ensure you get the best possible price for your catch. Reduce dependency on single buyers and gain control over your sales. Plan your fishing trips with more confidence.
-            </p>
-          </TabsContent>
-          <TabsContent value="traders" className="mt-6 p-6 bg-card rounded-lg border">
-            <h3 className="text-xl font-semibold mb-2">Verified Supply & Reduced Spoilage</h3>
-            <p className="text-muted-foreground">
-              Source fresh catch directly from fishers with reliable, traceable records. Reduce spoilage by purchasing right at the landing site and improve the quality of your inventory. Plan your logistics with better visibility into upcoming supply.
-            </p>
-          </TabsContent>
-          <TabsContent value="regulators" className="mt-6 p-6 bg-card rounded-lg border">
-            <h3 className="text-xl font-semibold mb-2">Data for Better Management</h3>
-            <p className="text-muted-foreground">
-              Gain access to anonymized catch reports and market data. Use these powerful insights to inform sustainable fisheries management, monitor stock health, and develop policies that support the local fishing economy without compromising privacy.
-            </p>
-          </TabsContent>
-        </Tabs>
+        <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {features.map((feature) => (
+            <Card key={feature.title} className="text-center group transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-primary">
+              <CardHeader>
+                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
+                  <feature.icon className="h-8 w-8" />
+                </div>
+              </CardHeader>
+              <CardContent>
+                <CardTitle className="text-xl">{feature.title}</CardTitle>
+                <p className="mt-2 text-muted-foreground">{feature.description}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
       </div>
     </section>
   );

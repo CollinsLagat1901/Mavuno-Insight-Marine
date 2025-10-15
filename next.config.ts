@@ -3,9 +3,6 @@ import type {NextConfig} from 'next';
 const nextConfig: NextConfig = {
   devIndicators: {
     buildActivity: false,
-    allowedDevOrigins: [
-      'https://6000-firebase-studio-1760560361205.cluster-64pjnskmlbaxowh5lzq6i7v4ra.cloudworkstations.dev',
-    ],
   },
   /* config options here */
   typescript: {

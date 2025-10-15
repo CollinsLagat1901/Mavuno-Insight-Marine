@@ -2,72 +2,58 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import Image from "next/image";
 import { getPlaceholderImage } from "@/lib/images";
+import { Users, TrendingUp, MapPin } from "lucide-react";
+
+const stats = [
+  { icon: Users, value: "200+", label: "Fishers Onboarded" },
+  { icon: TrendingUp, value: "25%", label: "Higher Prices Reported" },
+  { icon: MapPin, value: "3", label: "Major Coastal Markets" },
+];
 
 export function SocialProof() {
   const avatarImage = getPlaceholderImage("testimonial-avatar");
-  const partnerLogos = [
-    getPlaceholderImage("partner-logo-1"),
-    getPlaceholderImage("partner-logo-2"),
-    getPlaceholderImage("partner-logo-3"),
-  ];
 
   return (
-    <section id="social-proof" className="py-16 sm:py-24 bg-card">
+    <section id="social-proof" className="py-16 sm:py-24 bg-secondary">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-5xl font-headline text-secondary-foreground">
             Trusted by the Community
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            We are starting with pilot programs to prove our value and build credibility one fisher at a time.
-          </p>
         </div>
 
-        <div className="mt-12 max-w-4xl mx-auto">
-          <Card className="bg-background border-2 border-primary/20 p-8">
+        <div className="mt-16 grid gap-8 md:grid-cols-3">
+          {stats.map((stat) => (
+            <Card key={stat.label} className="text-center bg-background/50 py-8">
+              <CardContent>
+                <stat.icon className="h-12 w-12 text-primary mx-auto" />
+                <p className="text-4xl font-bold mt-4">{stat.value}</p>
+                <p className="text-muted-foreground mt-1">{stat.label}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+
+        <div className="mt-16 max-w-3xl mx-auto">
+          <Card className="bg-background border p-8 shadow-lg">
             <CardContent className="p-0">
               <div className="flex flex-col items-center text-center">
                 <Avatar className="h-20 w-20 mb-4">
                   <AvatarImage src={avatarImage.imageUrl} alt={avatarImage.description} data-ai-hint={avatarImage.imageHint} />
-                  <AvatarFallback>JD</AvatarFallback>
+                  <AvatarFallback>AK</AvatarFallback>
                 </Avatar>
                 <blockquote className="text-lg italic text-foreground">
-                  &quot;Using Mavuno Insight during the pilot has been a game changer. I sold my catch 30% higher than usual and saved hours. This is the future for us.&quot;
+                  &quot;Before Mavuno, I sold blindly. Now I know my price before I leave the boat. It has changed everything for my family.&quot;
                 </blockquote>
                 <p className="mt-4 font-semibold text-foreground">
-                  Juma K., Pilot Fisher
+                  Ali, Pilot Fisher
                 </p>
-                <p className="text-sm text-muted-foreground">Mombasa, Kenya</p>
+                <p className="text-sm text-muted-foreground">Malindi, Kenya</p>
               </div>
             </CardContent>
           </Card>
         </div>
 
-        <div className="mt-16">
-          <p className="text-center text-sm font-semibold text-muted-foreground uppercase tracking-wider">
-            Our Pilot Partners
-          </p>
-          <div className="mt-6 flex justify-center items-center gap-8 md:gap-12 flex-wrap">
-            {partnerLogos.map((logo) => (
-              <div key={logo.id} className="relative h-12 w-32 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
-                <Image
-                  src={logo.imageUrl}
-                  alt={logo.description}
-                  fill
-                  className="object-contain"
-                  data-ai-hint={logo.imageHint}
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-        
-        <div className="mt-16 max-w-2xl mx-auto text-center p-4 bg-background rounded-lg border">
-          <h4 className="font-semibold">Your Data, Your Control</h4>
-          <p className="text-sm text-muted-foreground mt-2">
-            We are committed to transparency. Your personal and catch data is securely encrypted and is never shared without your explicit consent. Buyer verification and clear data retention rules protect everyone on the platform.
-          </p>
-        </div>
       </div>
     </section>
   );

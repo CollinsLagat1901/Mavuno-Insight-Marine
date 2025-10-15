@@ -3,10 +3,11 @@ import { Hero } from "@/components/landing/hero";
 import { Problem } from "@/components/landing/problem";
 import { HowItWorks } from "@/components/landing/how-it-works";
 import { Features } from "@/components/landing/features";
-import { Benefits } from "@/components/landing/benefits";
 import { SocialProof } from "@/components/landing/social-proof";
 import { CtaSection } from "@/components/landing/cta-section";
 import { Footer } from "@/components/landing/footer";
+import { Solution } from "@/components/landing/solution";
+import { WaveDivider } from "@/components/landing/wave-divider";
 
 export default function HomePage() {
   return (
@@ -15,9 +16,9 @@ export default function HomePage() {
       <main className="flex-1">
         <Hero />
         <Problem />
+        <Solution />
         <HowItWorks />
         <Features />
-        <Benefits />
         <SocialProof />
         <CtaSection />
       </main>
